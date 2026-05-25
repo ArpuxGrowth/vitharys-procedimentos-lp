@@ -1,0 +1,2117 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vitharys — Procedimentos & Especialidades</title>
+
+    <!-- style sheet -->
+    <link rel="stylesheet" type="text/css" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <a href="https://vitharys.com.br" class="nav-logo">
+        <div class="nav-wordmark">
+          Vitharys
+          <small>Medicina Integrada</small>
+        </div>
+      </a>
+      <div class="nav-right">
+        <span class="nav-count"
+          >Total: <strong id="navTotal">165</strong> procedimentos</span
+        >
+        <a href="https://vitharys.com.br" target="_blank" class="nav-book"
+          >Agendar</a
+        >
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <p class="hero-tag">Clínica Vitharys — Cidade Jardim, SP</p>
+          <h1>Cuidado <strong>integral</strong><br />em um só lugar</h1>
+          <p class="hero-sub">
+            Explore todos os procedimentos, especialidades e tecnologias
+            disponíveis na Vitharys. Use a busca para encontrar o cuidado que
+            você precisa.
+          </p>
+        </div>
+        <div class="hero-nums">
+          <div class="hero-num">
+            <span class="hero-num-val">10</span>
+            <span class="hero-num-label">Categorias</span>
+          </div>
+          <div class="hero-num">
+            <span class="hero-num-val">165+</span>
+            <span class="hero-num-label">Procedimentos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTROLS -->
+    <div class="controls">
+      <div class="controls-inner">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Buscar procedimento…"
+          />
+        </div>
+        <div class="filters" id="filterBtns">
+          <button class="filter-btn active" data-cat="all">Todos</button>
+          <button class="filter-btn" data-cat="consultas">Consultas</button>
+          <button class="filter-btn" data-cat="estetica">Estética</button>
+          <button class="filter-btn" data-cat="exames">Exames</button>
+          <button class="filter-btn" data-cat="procedimentos">Clínicos</button>
+          <button class="filter-btn" data-cat="regenerativa">
+            Regenerativa
+          </button>
+          <button class="filter-btn" data-cat="bemestar">Bem-Estar</button>
+          <button class="filter-btn" data-cat="genetica">Genética</button>
+          <button class="filter-btn" data-cat="capilar">Capilar</button>
+          <button class="filter-btn" data-cat="cirurgia">Cirurgia</button>
+        </div>
+        <span class="results-label"
+          >Exibindo <strong id="countVisible">165</strong></span
+        >
+      </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main" id="mainContent">
+      <!-- helper macro: cada card = imagem + nome + desc + tag -->
+      <!-- CONSULTAS -->
+      <div class="cat-group reveal" data-cat="consultas">
+        <div class="cat-header">
+          <div class="cat-dot"></div>
+          <span class="cat-name">Consultas Médicas</span>
+          <span class="cat-count">13 procedimentos</span>
+        </div>
+        <div class="proc-grid">
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta cardiologista coração cardiovascular"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Cardiologista</div>
+              <div class="proc-desc">
+                Avaliação do sistema cardiovascular, prevenção e tratamento de
+                doenças cardíacas.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta cirurgiã vascular varizes"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Cirurgiã Vascular</div>
+              <div class="proc-desc">
+                Avaliação e tratamento de doenças vasculares, varizes e
+                arteriopatias.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta cirurgião plástico estética"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Cirurgião Plástico</div>
+              <div class="proc-desc">
+                Planejamento para procedimentos estéticos e reconstrutores.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta endócrino endocrinologia hormônio tireoide diabetes"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Endocrinologista</div>
+              <div class="proc-desc">
+                Avaliação hormonal, metabolismo, tireoide, diabetes e distúrbios
+                endócrinos.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta fonoaudióloga voz fala deglutição"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Fonoaudióloga</div>
+              <div class="proc-desc">
+                Avaliação e tratamento de distúrbios de fala, voz e deglutição.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta gastro gastroenterologia digestivo"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Gastroenterologista</div>
+              <div class="proc-desc">
+                Diagnóstico e tratamento de doenças do sistema digestivo, fígado
+                e intestino.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta ginecologista obstetrícia preventivo pré-natal"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Ginecologista</div>
+              <div class="proc-desc">
+                Saúde feminina, acompanhamento ginecológico, preventivos e
+                pré-natal.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta nutricionista nutrição alimentação emagrecimento"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Nutricionista</div>
+              <div class="proc-desc">
+                Orientação alimentar personalizada para emagrecimento, saúde e
+                performance.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta nutróloga nutrologia suplementação"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Nutróloga</div>
+              <div class="proc-desc">
+                Avaliação médica da nutrição, suplementação e tratamento de
+                distúrbios alimentares.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta ortopedista ortopedia articulação coluna lesão"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Ortopedista</div>
+              <div class="proc-desc">
+                Avaliação e tratamento de lesões musculoesqueléticas,
+                articulações e coluna vertebral.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta otorrino otorrinolaringologia ouvido nariz garganta"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Otorrinolaringologista</div>
+              <div class="proc-desc">
+                Tratamento de doenças do ouvido, nariz, garganta e vias aéreas
+                superiores.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta psicóloga psicologia saúde mental"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Psicóloga</div>
+              <div class="proc-desc">
+                Suporte psicológico, psicoterapia individual e acompanhamento em
+                saúde mental.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="consultas"
+            data-name="consulta urologista urologia próstata masculino"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Consulta Urologista</div>
+              <div class="proc-desc">
+                Saúde do trato urinário e sistema reprodutor masculino, próstata
+                e fertilidade.
+              </div>
+              <span class="proc-tag">Consulta</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ESTÉTICA -->
+      <div
+        class="cat-group reveal"
+        data-cat="estetica"
+        style="transition-delay: 0.08s"
+      >
+        <div class="cat-header">
+          <div class="cat-dot"></div>
+          <span class="cat-name">Estética & Rejuvenescimento</span
+          ><span class="cat-count">20 procedimentos</span>
+        </div>
+        <div class="proc-grid">
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="botox toxina botulinica dysport rugas expressão"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Toxina Botulínica (Botox / Dysport)</div>
+              <div class="proc-desc">
+                Aplicação de toxina botulínica para suavização de linhas de
+                expressão com resultado natural.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="preenchimento seringa facial ácido hialurônico volume"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Preenchimento Facial</div>
+              <div class="proc-desc">
+                Ácido hialurônico para restaurar volume e harmonizar traços
+                faciais com naturalidade.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="preenchimento labial lábios volume definição"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Preenchimento Labial</div>
+              <div class="proc-desc">
+                Volumização e definição dos lábios respeitando a harmonia
+                facial.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="microagulhamento facial dermapen colágeno renovação"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Microagulhamento Facial (Dermapen)</div>
+              <div class="proc-desc">
+                Estimulação do colágeno por microlesões controladas para
+                renovação celular e firmeza.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="fios pdo espiculado liso parafuso bioestimulador lifting"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Fios PDO</div>
+              <div class="proc-desc">
+                Bioestimuladores de colágeno em fios absorvíveis para lifting e
+                firmeza sem cirurgia.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="intradermoterapia facial corporal costas coxas flacidez celulite"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Intradermoterapia</div>
+              <div class="proc-desc">
+                Micrococktails vitamínicos para tratar flacidez, gordura
+                localizada e celulite em face e corpo.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="limpeza pele peeling ultrassônico led máscaras facial"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">
+                Limpeza de Pele + Peeling Ultrassônico
+              </div>
+              <div class="proc-desc">
+                Limpeza profunda com ultrassom, esfoliação, máscaras e LED para
+                pele renovada e luminosa.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="máscaras faciais hidratação ativos terapêuticas"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Máscaras Faciais</div>
+              <div class="proc-desc">
+                Aplicação de máscaras terapêuticas com ativos para hidratação e
+                revitalização da pele.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="ledterapia luz fototerapia led renovação celular pele"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">LEDterapia</div>
+              <div class="proc-desc">
+                Fototerapia com LEDs de diferentes comprimentos de onda para
+                estimular renovação celular.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="radiofrequência pulsada flacidez colágeno contorno remodelação"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Radiofrequência Pulsada</div>
+              <div class="proc-desc">
+                Aquecimento profundo dos tecidos para estimular colágeno,
+                flacidez e remodelar o contorno.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="unyque pro corporal facial tecnologia avançada tratamento"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Unyque Pro</div>
+              <div class="proc-desc">
+                Equipamento multifuncional avançado para tratamentos corporais e
+                faciais com alta tecnologia.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="drenagem corporal linfática massagem contorno retenção"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Drenagem Corporal</div>
+              <div class="proc-desc">
+                Estimulação do sistema linfático para reduzir retenção de
+                líquidos e modelar o contorno.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="drenagem facial linfática rosto desinchar tonificar"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Drenagem Facial</div>
+              <div class="proc-desc">
+                Massagem linfática no rosto para desinchar, iluminar e tonificar
+                a pele com movimentos suaves.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="ozonioterapia ozônio tratamento inflamação cicatrização circulação"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Ozonioterapia</div>
+              <div class="proc-desc">
+                Aplicação terapêutica de ozônio para combater inflamações e
+                acelerar cicatrização.
+              </div>
+              <span class="proc-tag">Estética · Terapêutico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="laser terapia mr5 activ pro lasershower bioestimulação celular analgesia"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Laser Terapia (MR5 Activ Pro)</div>
+              <div class="proc-desc">
+                Lasershower de alta potência para bioestimulação celular,
+                analgesia e regeneração tecidual.
+              </div>
+              <span class="proc-tag">Estética · Terapêutico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="câmara hiperbárica oxigenação sessão vitalidade"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Câmara Hiperbárica</div>
+              <div class="proc-desc">
+                Oxigênio puro em pressão elevada para acelerar recuperação,
+                tratar inflamações e aumentar vitalidade.
+              </div>
+              <span class="proc-tag">Estética · Saúde</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="body gee modelagem tonificação corporal contorno firmeza"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Body Gee</div>
+              <div class="proc-desc">
+                Tratamento corporal com técnica exclusiva de modelagem e
+                tonificação para firmeza da pele.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="retirada nevus pintas lesão pele remoção minimamente invasiva"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Retirada de Nevus / Pintas</div>
+              <div class="proc-desc">
+                Remoção segura de nevus e pintas com técnica minimamente
+                invasiva.
+              </div>
+              <span class="proc-tag">Dermatologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="eletrocoagulação lesão tumor pele mucosas remoção benigna"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Eletrocoagulação de Lesões de Pele</div>
+              <div class="proc-desc">
+                Remoção de lesões benignas de pele por eletrocoagulação com
+                mínima cicatriz.
+              </div>
+              <span class="proc-tag">Dermatologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="estetica"
+            data-name="exérese lesão tumor pele mucosas cirúrgica análise"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Exérese de Lesão / Tumor de Pele</div>
+              <div class="proc-desc">
+                Remoção cirúrgica de lesões cutâneas com análise
+                anatomopatológica para diagnóstico seguro.
+              </div>
+              <span class="proc-tag">Dermatologia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EXAMES -->
+      <div
+        class="cat-group reveal"
+        data-cat="exames"
+        style="transition-delay: 0.12s"
+      >
+        <div class="cat-header">
+          <div class="cat-dot"></div>
+          <span class="cat-name">Exames & Diagnóstico</span
+          ><span class="cat-count">29 procedimentos</span>
+        </div>
+        <div class="proc-grid">
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="exame de sangue laboratorial marcadores saúde"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Exame de Sangue</div>
+              <div class="proc-desc">
+                Coleta e análise laboratorial para avaliação de marcadores de
+                saúde, metabólicos e hormonais.
+              </div>
+              <span class="proc-tag">Diagnóstico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="eletrocardiograma ecg coração arritmia"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Eletrocardiograma (ECG)</div>
+              <div class="proc-desc">
+                Registro da atividade elétrica do coração para diagnóstico de
+                arritmias e condições cardíacas.
+              </div>
+              <span class="proc-tag">Cardiologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="ecodopplercardiograma ecocardiograma coração função cardíaca valvular"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Ecodopplercardiograma</div>
+              <div class="proc-desc">
+                Ultrassonografia do coração em tempo real para avaliação da
+                função cardíaca e valvular.
+              </div>
+              <span class="proc-tag">Cardiologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="holter 24 horas 7 dias monitoramento cardíaco digital arritmia"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Holter 24h e 7 dias</div>
+              <div class="proc-desc">
+                Monitoramento contínuo da atividade cardíaca para detecção de
+                arritmias eventuais.
+              </div>
+              <span class="proc-tag">Cardiologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="doppler colorido arterial venoso membros carotidas tireoide fluxo sanguíneo"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Doppler Colorido</div>
+              <div class="proc-desc">
+                Avaliação do fluxo sanguíneo em artérias e veias de membros,
+                carótidas, tireoide e outras regiões.
+              </div>
+              <span class="proc-tag">Vascular · Diagnóstico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="ultrassonografia abdômen tireoide mamas rins pélvica obstetrica imagem"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Ultrassonografia</div>
+              <div class="proc-desc">
+                Exames de imagem por ultrassom de diversas regiões: abdômen,
+                tireoide, mamas, rins, pélvica e outras.
+              </div>
+              <span class="proc-tag">Imagem · Diagnóstico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="polissonografia sono noite biologix watchpat apneia insônia"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Polissonografia</div>
+              <div class="proc-desc">
+                Monitoramento completo do sono para diagnóstico de apneia,
+                insônia e outros distúrbios.
+              </div>
+              <span class="proc-tag">Diagnóstico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="dutch test hormônios precisão urina adrenal"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">DUTCH Test</div>
+              <div class="proc-desc">
+                Teste avançado de hormônios em urina seca para avaliação
+                detalhada do perfil hormonal e adrenal.
+              </div>
+              <span class="proc-tag">Hormonal</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="bioimpedância composição corporal gordura massa muscular hidratação"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Bioimpedância</div>
+              <div class="proc-desc">
+                Avaliação da composição corporal — gordura, massa muscular,
+                hidratação e metabolismo basal.
+              </div>
+              <span class="proc-tag">Avaliação Corporal</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="calorimetria indireta metabolismo basal gasto energético dieta"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Calorimetria Indireta</div>
+              <div class="proc-desc">
+                Medição precisa do metabolismo basal e gasto energético para
+                personalização de dietas.
+              </div>
+              <span class="proc-tag">Metabolismo</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="dinamômetro força muscular bilateral preensão sarcopenia"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Dinamômetro Bilateral</div>
+              <div class="proc-desc">
+                Avaliação objetiva da força muscular para rastreamento de
+                sarcopenia e funcionalidade.
+              </div>
+              <span class="proc-tag">Avaliação Física</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="termometria termografia infravermelho cutânea inflamação vascular corpo inteiro"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Termometria Cutânea (Termografia)</div>
+              <div class="proc-desc">
+                Mapeamento térmico corporal por infravermelho para detecção de
+                inflamações e disfunções vasculares.
+              </div>
+              <span class="proc-tag">Diagnóstico · Imagem</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="freestyle libre monitor glicemia contínuo diabetes glicose sensor"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Freestyle Libre 2</div>
+              <div class="proc-desc">
+                Sensor de monitoramento contínuo de glicose para acompanhamento
+                preciso de diabéticos.
+              </div>
+              <span class="proc-tag">Endocrinologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="papanicolau citopatologia cervico-vaginal preventivo oncótico colo útero"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Papanicolau</div>
+              <div class="proc-desc">
+                Citopatologia cérvico-vaginal para rastreamento de lesões
+                precursoras e câncer do colo do útero.
+              </div>
+              <span class="proc-tag">Ginecologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="peniscopia pênis HPV DST urologia avaliação"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Peniscopia</div>
+              <div class="proc-desc">
+                Exame amplificado do pênis para diagnóstico de lesões por HPV,
+                DSTs e outras alterações urológicas.
+              </div>
+              <span class="proc-tag">Urologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="HPV genotipagem PCR vacina hibridização molecular orofaringe"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">HPV — Genotipagem e PCR</div>
+              <div class="proc-desc">
+                Diagnóstico molecular para identificação e tipagem do
+                papilomavírus humano em diferentes regiões.
+              </div>
+              <span class="proc-tag">Diagnóstico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="teste tolerância lactose intolerância alimentar digestão"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Teste de Tolerância à Lactose</div>
+              <div class="proc-desc">
+                Avaliação da capacidade de digestão da lactose para diagnóstico
+                de intolerância alimentar.
+              </div>
+              <span class="proc-tag">Gastroenterologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="anatomo patologia biópsia tecido histologia análise lesão"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Anatomia Patológica / Biópsia</div>
+              <div class="proc-desc">
+                Análise histológica de tecidos para diagnóstico preciso de
+                lesões benignas e malignas.
+              </div>
+              <span class="proc-tag">Diagnóstico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="micológico direto fungo pele procedimento raspado micose"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Micológico Direto</div>
+              <div class="proc-desc">
+                Exame de raspado de pele para identificação de fungos e
+                diagnóstico de micoses cutâneas.
+              </div>
+              <span class="proc-tag">Dermatologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="mapa humano avaliação completa online saúde preventiva riscos"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Mapa Humano</div>
+              <div class="proc-desc">
+                Avaliação integrada e completa do estado de saúde do paciente,
+                mapeando riscos e prioridades.
+              </div>
+              <span class="proc-tag">Medicina Preventiva</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="sexagem fetal sexo bebê sangue prenatal 8 semanas"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Sexagem Fetal</div>
+              <div class="proc-desc">
+                Determinação do sexo do bebê por exame de sangue materno a
+                partir de 8 semanas de gestação.
+              </div>
+              <span class="proc-tag">Obstetrícia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="oximetria oxigênio saturação pulso monitoramento"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Oximetria</div>
+              <div class="proc-desc">
+                Monitoramento não invasivo da saturação de oxigênio no sangue e
+                frequência cardíaca.
+              </div>
+              <span class="proc-tag">Diagnóstico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="gimap microbioma intestinal assay plus PCR quantitativo patógenos"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">GI-MAP</div>
+              <div class="proc-desc">
+                Análise avançada do microbioma intestinal por PCR quantitativo
+                para identificar desequilíbrios.
+              </div>
+              <span class="proc-tag">Microbioma</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="tococardiografia batimento bebê fetal cardiotocografia obstetrícia"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Tococardiografia</div>
+              <div class="proc-desc">
+                Monitoramento da frequência cardíaca fetal e contrações uterinas
+                para avaliação do bebê.
+              </div>
+              <span class="proc-tag">Obstetrícia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="videoendoscopia naso sinusal nariz seios paranasais sinusite"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Videoendoscopia Naso-Sinusal</div>
+              <div class="proc-desc">
+                Exame endoscópico das cavidades nasais e seios paranasais para
+                diagnóstico de sinusites e pólipos.
+              </div>
+              <span class="proc-tag">Otorrinolaringologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="videofaringolaringoscopia faringe laringe disfagia nódulos vocais"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Videofaringo-Laringoscopia</div>
+              <div class="proc-desc">
+                Avaliação endoscópica da faringe e laringe para diagnóstico de
+                disfagias e lesões vocais.
+              </div>
+              <span class="proc-tag">Otorrinolaringologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="videolaringoestroboscopia cordas vocais voz disfonia estroboscópio"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Videolaringo-Estroboscopia</div>
+              <div class="proc-desc">
+                Avaliação da vibração das pregas vocais com luz estroboscópica
+                para diagnóstico de disfonia.
+              </div>
+              <span class="proc-tag">Otorrinolaringologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="teste hipersensibilidade alimentar intolerância 108 216 alimentos imunologia"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Teste de Hipersensibilidade Alimentar</div>
+              <div class="proc-desc">
+                Análise de reatividade imunológica a 108 ou 216 alimentos para
+                identificar intolerâncias e sensibilidades.
+              </div>
+              <span class="proc-tag">Nutrição · Imunologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="exames"
+            data-name="gonococos PCR DST infecção gonococo sexualmente transmissível"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Gonococo (PCR)</div>
+              <div class="proc-desc">
+                Teste molecular de alta sensibilidade para diagnóstico de
+                gonorréia.
+              </div>
+              <span class="proc-tag">Diagnóstico · DST</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROCEDIMENTOS CLÍNICOS -->
+      <div
+        class="cat-group reveal"
+        data-cat="procedimentos"
+        style="transition-delay: 0.16s"
+      >
+        <div class="cat-header">
+          <div class="cat-dot"></div>
+          <span class="cat-name">Procedimentos Clínicos</span
+          ><span class="cat-count">21 procedimentos</span>
+        </div>
+        <div class="proc-grid">
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="fisioterapia reabilitação músculo articulação funcional"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Fisioterapia</div>
+              <div class="proc-desc">
+                Reabilitação funcional, fortalecimento muscular e alívio da dor
+                por fisioterapeuta especializado.
+              </div>
+              <span class="proc-tag">Reabilitação</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="soroterapia soro vitaminas intravenoso EV hidratação imunidade"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Soroterapia IV</div>
+              <div class="proc-desc">
+                Infusão intravenosa de vitaminas, minerais e nutrientes para
+                hidratação, imunidade e performance.
+              </div>
+              <span class="proc-tag">Suplementação IV</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="medicação EV IM endovenosa intramuscular injetável prescrição"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Medicação EV / IM</div>
+              <div class="proc-desc">
+                Administração de medicamentos por via endovenosa ou
+                intramuscular conforme prescrição médica.
+              </div>
+              <span class="proc-tag">Clínico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="mesoterapia ortopédica lombar dor articular infiltração cocktail"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Mesoterapia Ortopédica</div>
+              <div class="proc-desc">
+                Micrococktails medicamentosos em pontos específicos para tratar
+                dores articulares e lombares.
+              </div>
+              <span class="proc-tag">Ortopedia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="proloterapia proliferação tecido regeneração tendão ligamento dor crônica"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Proloterapia</div>
+              <div class="proc-desc">
+                Injeção de solução proliferante em ligamentos e tendões para
+                estimular regeneração e tratar dores crônicas.
+              </div>
+              <span class="proc-tag">Medicina Regenerativa</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="terapia ondas choque extracorpórea partes moles tendinopatia fasciite calcificação"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Terapia por Ondas de Choque</div>
+              <div class="proc-desc">
+                Ondas acústicas para tratar tendinopatias, fasciite plantar e
+                calcificações de forma não invasiva.
+              </div>
+              <span class="proc-tag">Ortopedia · Reabilitação</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="viscossuplementação ácido hialurônico joelho articulação BMA plaquetas lubrificação"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Viscossuplementação</div>
+              <div class="proc-desc">
+                Injeção de ácido hialurônico e plaquetas nas articulações para
+                lubrificação e regeneração.
+              </div>
+              <span class="proc-tag">Ortopedia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="corticoide infiltração antiinflamatório articulação dor rápida"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Corticoide (Infiltração)</div>
+              <div class="proc-desc">
+                Aplicação de corticoide em articulações e tecidos moles para
+                controle rápido de inflamação e dor.
+              </div>
+              <span class="proc-tag">Ortopedia · Clínico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="implanon inserção remoção anticoncepcional implante hormonal subdérmico"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Implanon — Inserção e Retirada</div>
+              <div class="proc-desc">
+                Implante contraceptivo subdérmico de longa duração com
+                acompanhamento médico completo.
+              </div>
+              <span class="proc-tag">Ginecologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="DIU dispositivo intrauterino inserção introdução colocação contraceptivo longo prazo"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">DIU — Inserção</div>
+              <div class="proc-desc">
+                Colocação de dispositivo intrauterino para contracepção de longa
+                duração com acompanhamento médico.
+              </div>
+              <span class="proc-tag">Ginecologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="sangria terapêutica flebotomia hemocromatose policitemia ferro"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Sangria Terapêutica</div>
+              <div class="proc-desc">
+                Flebotomia controlada para tratamento de hemocromatose,
+                policitemia e distúrbios do metabolismo do ferro.
+              </div>
+              <span class="proc-tag">Hematologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="curetagem simples lesão pele verrugas moluscos raspagem"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Curetagem Simples de Lesões de Pele</div>
+              <div class="proc-desc">
+                Remoção de lesões cutâneas superficiais (verrugas, moluscos) por
+                raspagem controlada.
+              </div>
+              <span class="proc-tag">Dermatologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="desbridamento cirúrgico ferida limpeza tecido necrosado cicatrização"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Desbridamento Cirúrgico</div>
+              <div class="proc-desc">
+                Remoção cirúrgica de tecido necrosado ou inviável de feridas
+                para favorecer a cicatrização.
+              </div>
+              <span class="proc-tag">Cirurgia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="drenagem abscesso incisão infecção coleção purulenta"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Drenagem de Abscesso</div>
+              <div class="proc-desc">
+                Procedimento para esvaziamento e tratamento de coleções
+                purulentas localizadas em tecidos moles.
+              </div>
+              <span class="proc-tag">Cirurgia Ambulatorial</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="retirada pontos sutura pós operatório curativo ferida"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Retirada de Pontos</div>
+              <div class="proc-desc">
+                Remoção de pontos de sutura após procedimentos cirúrgicos ou
+                tratamentos de feridas.
+              </div>
+              <span class="proc-tag">Pós-Operatório</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="remoção cerume ouvido otorrino lavagem auricular desobstrução limpeza"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Remoção de Cerume</div>
+              <div class="proc-desc">
+                Desobstrução e limpeza do canal auditivo externo de forma segura
+                e eficaz.
+              </div>
+              <span class="proc-tag">Otorrinolaringologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="HPV vacina nonavalente 9 tipos prevenção imunização"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Vacina HPV Nonavalente</div>
+              <div class="proc-desc">
+                Imunização contra 9 tipos do papilomavírus humano responsáveis
+                por cânceres e condilomas genitais.
+              </div>
+              <span class="proc-tag">Imunização</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="creme fator crescimento EGF cicatrização regeneração pele epiderme"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Creme Fator de Crescimento (EGF)</div>
+              <div class="proc-desc">
+                Formulação com fator de crescimento epidérmico para regeneração
+                e rejuvenescimento da pele.
+              </div>
+              <span class="proc-tag">Dermatologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="avaliação educador físico personal exercício prescrição saúde movimento"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Avaliação com Educador Físico</div>
+              <div class="proc-desc">
+                Avaliação física completa com prescrição de exercícios
+                personalizada para saúde e reabilitação.
+              </div>
+              <span class="proc-tag">Saúde & Movimento</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="teste rápido influenza gripe A B covid diagnóstico rápido minutos"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Teste Rápido Influenza + COVID</div>
+              <div class="proc-desc">
+                Diagnóstico rápido para detecção simultânea de Influenza A, B e
+                COVID-19 com resultado em minutos.
+              </div>
+              <span class="proc-tag">Diagnóstico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="procedimentos"
+            data-name="terapia sexual sexualidade consulta disfunção íntimo integrado"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Terapia Sexual</div>
+              <div class="proc-desc">
+                Atendimento especializado para disfunções sexuais e bem-estar
+                íntimo com abordagem integrativa.
+              </div>
+              <span class="proc-tag">Saúde Sexual</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MEDICINA REGENERATIVA -->
+      <div
+        class="cat-group reveal"
+        data-cat="regenerativa"
+        style="transition-delay: 0.2s"
+      >
+        <div class="cat-header">
+          <div class="cat-dot"></div>
+          <span class="cat-name">Medicina Regenerativa</span
+          ><span class="cat-count">8 procedimentos</span>
+        </div>
+        <div class="proc-grid">
+          <div
+            class="proc-card"
+            data-cat="regenerativa"
+            data-name="ExoCUB PRP medicina regenerativa plasma rico plaquetas exossomas"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">ExoCUB com PRP</div>
+              <div class="proc-desc">
+                Combinação de exossomas purificados com plasma rico em plaquetas
+                para regeneração tecidual acelerada.
+              </div>
+              <span class="proc-tag">Regenerativa</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="regenerativa"
+            data-name="exossomos células tronco regeneração tecidual anti-inflamatório rejuvenescimento celular"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Exossomos</div>
+              <div class="proc-desc">
+                Vesículas extracelulares com fatores de crescimento para
+                regeneração e rejuvenescimento celular.
+              </div>
+              <span class="proc-tag">Regenerativa · Inovação</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="regenerativa"
+            data-name="hybrid medicina regenerativa protocolo híbrido agentes resultados superiores"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Hybrid (Medicina Regenerativa)</div>
+              <div class="proc-desc">
+                Protocolo híbrido que combina diferentes agentes regenerativos
+                para resultados superiores em tecidos comprometidos.
+              </div>
+              <span class="proc-tag">Regenerativa</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="regenerativa"
+            data-name="gordura microfragmentada lipoenxertia células tronco adiposas articulação volume"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Gordura Microfragmentada</div>
+              <div class="proc-desc">
+                Transplante de gordura processada rica em células-tronco
+                adiposas para regeneração articular e volumização.
+              </div>
+              <span class="proc-tag">Regenerativa · Cirurgia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="regenerativa"
+            data-name="mini lipo lipoaspiração minimamente invasiva gordura localizada recuperação rápida"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Mini Lipo</div>
+              <div class="proc-desc">
+                Lipoaspiração minimamente invasiva para remoção de pequenas
+                áreas de gordura com recuperação rápida.
+              </div>
+              <span class="proc-tag">Cirurgia Minimamente Invasiva</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="regenerativa"
+            data-name="câmara hiperbárica oxigenação sessão regeneração celular inflamação recuperação"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Câmara Hiperbárica</div>
+              <div class="proc-desc">
+                Oxigenação hiperbárica para potencializar a regeneração celular
+                e reduzir inflamações.
+              </div>
+              <span class="proc-tag">Regenerativa · Oxigenação</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="regenerativa"
+            data-name="microagulhamento dermapen PRP plasma rico plaquetas rejuvenescimento cicatrização"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Microagulhamento com PRP</div>
+              <div class="proc-desc">
+                Microagulhamento combinado com plasma rico em plaquetas para
+                rejuvenescimento e cicatrização profunda.
+              </div>
+              <span class="proc-tag">Regenerativa · Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="regenerativa"
+            data-name="correção cicatriz reparação pele estética funcional quelóide hipertrófica"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Correção de Cicatriz</div>
+              <div class="proc-desc">
+                Tratamento especializado para melhora estética e funcional de
+                cicatrizes por técnicas combinadas.
+              </div>
+              <span class="proc-tag">Regenerativa · Dermatologia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BEM-ESTAR -->
+      <div
+        class="cat-group reveal"
+        data-cat="bemestar"
+        style="transition-delay: 0.24s"
+      >
+        <div class="cat-header">
+          <div class="cat-dot"></div>
+          <span class="cat-name">Bem-Estar & SPA</span
+          ><span class="cat-count">6 procedimentos</span>
+        </div>
+        <div class="proc-grid">
+          <div
+            class="proc-card"
+            data-cat="bemestar"
+            data-name="massagem relaxante corpo terapêutica spa bem-estar sueco oriental tensão"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Massagem Relaxante</div>
+              <div class="proc-desc">
+                Massagem terapêutica corporal com técnicas suecas e orientais
+                para alívio de tensões e bem-estar profundo.
+              </div>
+              <span class="proc-tag">SPA · Bem-Estar</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="bemestar"
+            data-name="yoga meditação mindfulness prática posturas respiração equilíbrio"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Yoga</div>
+              <div class="proc-desc">
+                Prática integrativa de posturas, respiração e meditação para
+                equilíbrio físico e mental.
+              </div>
+              <span class="proc-tag">Bem-Estar · Mente</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="bemestar"
+            data-name="câmara hiperbárica oxigenação longevidade vitalidade performance bem-estar"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Câmara Hiperbárica</div>
+              <div class="proc-desc">
+                Sessão de oxigenação hiperbárica para recuperação acelerada,
+                vitalidade e longevidade.
+              </div>
+              <span class="proc-tag">SPA · Longevidade</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="bemestar"
+            data-name="ozonioterapia ozônio desintoxicação imunidade bem-estar saúde terapêutico"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Ozonioterapia</div>
+              <div class="proc-desc">
+                Terapia com ozônio medicinal para desintoxicação, melhora da
+                imunidade e potencialização do bem-estar.
+              </div>
+              <span class="proc-tag">Bem-Estar · Terapêutico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="bemestar"
+            data-name="furo lóbulo orelha piercing brinco perfuração asséptica segura"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Furo de Lóbulo</div>
+              <div class="proc-desc">
+                Perfuração de lóbulo realizada com técnica segura e asséptica
+                com orientações de cuidado pós-procedimento.
+              </div>
+              <span class="proc-tag">Estética</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="bemestar"
+            data-name="lobuloplastia reconstrução lóbulo orelha rasgado alargado bilateral unilateral estética"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Lobuloplastia</div>
+              <div class="proc-desc">
+                Reconstrução cirúrgica do lóbulo da orelha rasgado ou alargado
+                com resultado estético natural.
+              </div>
+              <span class="proc-tag">Cirurgia · Estética</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GENÉTICA -->
+      <div
+        class="cat-group reveal"
+        data-cat="genetica"
+        style="transition-delay: 0.28s"
+      >
+        <div class="cat-header">
+          <div class="cat-dot"></div>
+          <span class="cat-name">Genética & Microbioma</span
+          ><span class="cat-count">10 procedimentos</span>
+        </div>
+        <div class="proc-grid">
+          <div
+            class="proc-card"
+            data-cat="genetica"
+            data-name="teste nutrigenetico nutrigenômica alimentação genética DNA perfil genômico"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Teste Nutrigenético</div>
+              <div class="proc-desc">
+                Análise genética para personalização da alimentação com base no
+                perfil genômico individual.
+              </div>
+              <span class="proc-tag">Genômica · Nutrição</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="genetica"
+            data-name="teste genético dermatológico pele envelhecimento testfy cuidados"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Teste Genético Dermatológico</div>
+              <div class="proc-desc">
+                Análise do perfil genético da pele para personalizar cuidados e
+                tratamentos com mais precisão.
+              </div>
+              <span class="proc-tag">Genômica · Dermatologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="genetica"
+            data-name="teste genético esportivo performance atleta exercício lesão recuperação testfy"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Teste Genético Esportivo</div>
+              <div class="proc-desc">
+                Identificação do perfil genético para performance esportiva,
+                recuperação e risco de lesões.
+              </div>
+              <span class="proc-tag">Genômica · Esporte</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="genetica"
+            data-name="teste genético ginecológico feminino hormônio menopausa fertilidade testfy"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Teste Genético Ginecológico</div>
+              <div class="proc-desc">
+                Análise genômica voltada para saúde hormonal feminina,
+                fertilidade e predisposições ginecológicas.
+              </div>
+              <span class="proc-tag">Genômica · Ginecologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="genetica"
+            data-name="teste genético câncer mama ovário BRCA predisposição risco hereditário"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Teste Genético de Câncer</div>
+              <div class="proc-desc">
+                Análise de variantes nos genes BRCA1 e BRCA2 para avaliação de
+                risco hereditário de câncer de mama e ovário.
+              </div>
+              <span class="proc-tag">Genômica · Oncologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="genetica"
+            data-name="microbioma intestinal testfy bactérias flora intestinal gut digestão imunidade metabólica"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Microbioma Intestinal (Testfy)</div>
+              <div class="proc-desc">
+                Mapeamento completo das bactérias intestinais para otimizar
+                digestão, imunidade e saúde metabólica.
+              </div>
+              <span class="proc-tag">Microbioma</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="genetica"
+            data-name="microbioma feminino vaginal flora testfy saúde íntima ginecológica desequilíbrio"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Microbioma Feminino (Testfy)</div>
+              <div class="proc-desc">
+                Análise do microbioma vaginal para diagnóstico de desequilíbrios
+                e personalização de tratamentos.
+              </div>
+              <span class="proc-tag">Microbioma · Ginecologia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="genetica"
+            data-name="nutrigenetico genética dermatológica combinado pele alimentação combo"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">
+                Nutrigenético + Genética Dermatológica
+              </div>
+              <div class="proc-desc">
+                Combinação dos testes nutrigenético e dermatológico para
+                abordagem integrada de alimentação e pele.
+              </div>
+              <span class="proc-tag">Genômica · Combo</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="genetica"
+            data-name="nutrigenetico genética esportiva combinado performance dieta exercício combo"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Nutrigenético + Genética Esportiva</div>
+              <div class="proc-desc">
+                Análise combinada de alimentação e performance física com base
+                no DNA para resultados maximizados.
+              </div>
+              <span class="proc-tag">Genômica · Combo</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="genetica"
+            data-name="nutrigenetico genética ginecológica feminina combo hormônio alimentação saúde"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Nutrigenético + Genética Ginecológica</div>
+              <div class="proc-desc">
+                Combinação de testes para saúde hormonal feminina e nutrição
+                personalizada com base no perfil genético.
+              </div>
+              <span class="proc-tag">Genômica · Combo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAPILAR -->
+      <div
+        class="cat-group reveal"
+        data-cat="capilar"
+        style="transition-delay: 0.32s"
+      >
+        <div class="cat-header">
+          <div class="cat-dot"></div>
+          <span class="cat-name">Saúde Capilar</span
+          ><span class="cat-count">4 procedimentos</span>
+        </div>
+        <div class="proc-grid">
+          <div
+            class="proc-card"
+            data-cat="capilar"
+            data-name="mesoterapia capilar queda cabelo calvície alopecia nutrientes vitaminas crescimento"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Mesoterapia Capilar</div>
+              <div class="proc-desc">
+                Microinjeções de nutrientes e fatores de crescimento no couro
+                cabeludo para combater queda e estimular crescimento.
+              </div>
+              <span class="proc-tag">Capilar</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="capilar"
+            data-name="ledterapia capilar luz LED fototerapia couro cabeludo queda folículo estimulação"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">LEDterapia Capilar</div>
+              <div class="proc-desc">
+                Fototerapia com LED de baixa intensidade para estimular
+                folículos capilares e reduzir a queda de cabelo.
+              </div>
+              <span class="proc-tag">Capilar</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="capilar"
+            data-name="mesoterapia capilar ledterapia combo tratamento queda cabelo protocolo"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Mesoterapia Capilar + LEDterapia</div>
+              <div class="proc-desc">
+                Protocolo combinado para resultado potencializado no tratamento
+                da alopecia e queda capilar.
+              </div>
+              <span class="proc-tag">Capilar · Combo</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="capilar"
+            data-name="microagulhamento capilar dermapen LED couro cabeludo queda calvície folículo reativação"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Microagulhamento Capilar + LEDterapia</div>
+              <div class="proc-desc">
+                Estimulação mecânica do couro cabeludo combinada com fototerapia
+                LED para reativação dos folículos.
+              </div>
+              <span class="proc-tag">Capilar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CIRURGIA -->
+      <div
+        class="cat-group reveal"
+        data-cat="cirurgia"
+        style="transition-delay: 0.36s"
+      >
+        <div class="cat-header">
+          <div class="cat-dot"></div>
+          <span class="cat-name">Cirurgia & Procedimentos Invasivos</span
+          ><span class="cat-count">8 procedimentos</span>
+        </div>
+        <div class="proc-grid">
+          <div
+            class="proc-card"
+            data-cat="cirurgia"
+            data-name="mini lipo lipoaspiração aspiração gordura localizada anestesia local"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Mini Lipo</div>
+              <div class="proc-desc">
+                Lipoaspiração minimamente invasiva focada em pequenas áreas com
+                anestesia local e recuperação rápida.
+              </div>
+              <span class="proc-tag">Cirurgia Plástica</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="cirurgia"
+            data-name="gordura microfragmentada lipoenxertia lipofilling transplante gordura células tronco cirurgia"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Gordura Microfragmentada</div>
+              <div class="proc-desc">
+                Coleta e reprocessamento de gordura autóloga rica em
+                células-tronco para enxertia regenerativa.
+              </div>
+              <span class="proc-tag">Cirurgia Regenerativa</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="cirurgia"
+            data-name="lobuloplastia reconstrução lóbulo orelha bilateral unilateral cirurgia plástica"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Lobuloplastia</div>
+              <div class="proc-desc">
+                Cirurgia de reconstrução do lóbulo da orelha com alta precisão
+                estética. Disponível uni ou bilateral.
+              </div>
+              <span class="proc-tag">Cirurgia Plástica</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="cirurgia"
+            data-name="inserção implante subdérmico hormonal contraceptivo ambulatorial cirurgia"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Inserção de Implante</div>
+              <div class="proc-desc">
+                Procedimento cirúrgico ambulatorial para inserção de implantes
+                subdérmicos contraceptivos ou terapêuticos.
+              </div>
+              <span class="proc-tag">Cirurgia Ambulatorial</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="cirurgia"
+            data-name="desbridamento cirúrgico ferida complexa limpeza tecido inviável cicatrização"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Desbridamento Cirúrgico</div>
+              <div class="proc-desc">
+                Limpeza cirúrgica de feridas complexas com remoção de tecidos
+                inviáveis para promover a cicatrização.
+              </div>
+              <span class="proc-tag">Cirurgia</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="cirurgia"
+            data-name="correção cicatriz cirúrgica reparação plástica quelóide hipertrófica retrátil"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Correção de Cicatriz</div>
+              <div class="proc-desc">
+                Cirurgia plástica reparadora para melhora estética e funcional
+                de cicatrizes hipertróficas e quelóides.
+              </div>
+              <span class="proc-tag">Cirurgia Plástica</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="cirurgia"
+            data-name="biópsia tecido diagnóstico histopatológico lesão análise cirúrgica"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Biópsia</div>
+              <div class="proc-desc">
+                Coleta cirúrgica de amostras de tecido para análise
+                histopatológica e diagnóstico preciso de lesões.
+              </div>
+              <span class="proc-tag">Cirurgia · Diagnóstico</span>
+            </div>
+          </div>
+          <div
+            class="proc-card"
+            data-cat="cirurgia"
+            data-name="biópsia pele punch lesão cutânea dermatologia fragmento diagnóstico"
+          >
+            <div class="proc-card-icon"></div>
+            <div class="proc-card-body">
+              <div class="proc-name">Biópsia de Pele</div>
+              <div class="proc-desc">
+                Coleta de fragmento de pele para diagnóstico dermatológico de
+                doenças cutâneas e lesões suspeitas.
+              </div>
+              <span class="proc-tag">Dermatologia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="empty-state" id="emptyState">
+        <p>Nenhum procedimento encontrado. Tente outro termo de busca.</p>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta">
+      <div class="cta-inner">
+        <h2>Pronto para cuidar<br />da sua <strong>saúde</strong>?</h2>
+        <p>
+          Nossa equipe multidisciplinar está pronta para orientar você no melhor
+          protocolo de cuidado integral.
+        </p>
+        <a href="https://vitharys.com.br" target="_blank" class="btn-cta"
+          >Agendar Consulta</a
+        >
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="f-brand">
+        <svg
+          width="22"
+          height="22"
+          viewBox="0 0 100 100"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <g fill="#D3D3B3" opacity="0.5">
+            <rect x="46" y="18" width="8" height="28" rx="1" />
+            <rect
+              x="46"
+              y="18"
+              width="8"
+              height="28"
+              rx="1"
+              transform="rotate(45 50 50)"
+            />
+            <rect
+              x="46"
+              y="18"
+              width="8"
+              height="28"
+              rx="1"
+              transform="rotate(90 50 50)"
+            />
+            <rect
+              x="46"
+              y="18"
+              width="8"
+              height="28"
+              rx="1"
+              transform="rotate(135 50 50)"
+            />
+            <rect
+              x="46"
+              y="26"
+              width="8"
+              height="18"
+              rx="1"
+              transform="rotate(22.5 50 50)"
+            />
+            <rect
+              x="46"
+              y="26"
+              width="8"
+              height="18"
+              rx="1"
+              transform="rotate(67.5 50 50)"
+            />
+            <rect
+              x="46"
+              y="26"
+              width="8"
+              height="18"
+              rx="1"
+              transform="rotate(112.5 50 50)"
+            />
+            <rect
+              x="46"
+              y="26"
+              width="8"
+              height="18"
+              rx="1"
+              transform="rotate(157.5 50 50)"
+            />
+          </g>
+        </svg>
+        <span class="f-wordmark">Vitharys</span>
+      </div>
+      <span class="f-copy"
+        >© 2026 Clínica Vitharys — Av. dos Tajurás, 9 - Morumbi, São Paulo - SP,
+        05670-000</span
+      >
+      <a href="https://vitharys.com.br" target="_blank">vitharys.com.br</a>
+    </footer>
+
+    <!-- javascript -->
+    <script type="text/javascript" src="js/main.js"></script>
+  </body>
+</html>
